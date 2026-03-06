@@ -1,0 +1,21 @@
+# ninja log v6
+6	763	1772823888231597660	CMakeFiles/TransportTicketingSystem_OOP.dir/Bilet.cpp.o	28f2ddf477978cfc
+5	504	1772824407338643729	CMakeFiles/TransportTicketingSystem_OOP.dir/Repository.cpp.o	885faec1cf500969
+13	882	1772824338570939488	CMakeFiles/TransportTicketingSystem_OOP.dir/Service.cpp.o	38f7ea16975d335b
+1	813	1772574052773894644	CMakeFiles/LAB_9_10.dir/UI.cpp.o	3c16a5ad629f2cb2
+14	892	1772824338571147571	CMakeFiles/TransportTicketingSystem_OOP.dir/Tests.cpp.o	1eb456d65fda2e87
+14	879	1772824338571250779	CMakeFiles/TransportTicketingSystem_OOP.dir/Moneda.cpp.o	99fd79adfe5a8d70
+1	812	1772574052773795353	CMakeFiles/LAB_9_10.dir/Service.cpp.o	6d12e99663b6bc07
+13	872	1772824338571046780	CMakeFiles/TransportTicketingSystem_OOP.dir/UI.cpp.o	8e527cd9e8e6a499
+3	148	1772824493288081939	build.ninja	33ed7c71dcc3adf7
+1	813	1772574052773689478	CMakeFiles/LAB_9_10.dir/Tests.cpp.o	1a18d9fc2e779764
+7	532	1772574072282384262	CMakeFiles/LAB_9_10.dir/Moneda.cpp.o	1220aef3747e6e78
+12	869	1772824338569810616	CMakeFiles/TransportTicketingSystem_OOP.dir/main.cpp.o	d9cb998e92f0b0ca
+0	810	1772574052773585145	CMakeFiles/LAB_9_10.dir/Repository.cpp.o	8f89cb1499e5ab8
+3	148	1772824493287431648	/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/cmake_install.cmake	33ed7c71dcc3adf7
+0	1022	1772824494681572571	CMakeFiles/TransportTests.dir/Bilet.cpp.o	b16a517e4a1f438c
+1	1029	1772824494681810904	CMakeFiles/TransportTests.dir/Repository.cpp.o	6f02a75669db787c
+0	1063	1772824494681325821	CMakeFiles/TransportTests.dir/Tests.cpp.o	63b23ee7b1db514b
+1	1068	1772824494682172195	CMakeFiles/TransportTests.dir/Service.cpp.o	b4449ddcc35cad7d
+1	1115	1772824494681701404	CMakeFiles/TransportTests.dir/Moneda.cpp.o	1d42a338afb17416
+1115	1234	1772824495796480752	TransportTests	2ce120f7a42bc37e

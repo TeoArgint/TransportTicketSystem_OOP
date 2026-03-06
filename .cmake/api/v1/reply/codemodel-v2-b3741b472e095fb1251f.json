@@ -1,0 +1,69 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "TransportTicketingSystem_OOP",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "TransportTests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-TransportTests-Debug-08c6658b3add0475992b.json",
+					"name" : "TransportTests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "TransportTicketingSystem::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-TransportTicketingSystem-Debug-f4c2fb9a3241990f9f09.json",
+					"name" : "TransportTicketingSystem",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+		"source" : "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

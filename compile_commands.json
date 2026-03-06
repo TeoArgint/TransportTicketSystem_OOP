@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTicketingSystem.dir/main.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/main.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/main.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTicketingSystem.dir/Bilet.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Bilet.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Bilet.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir/Bilet.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTicketingSystem.dir/Moneda.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Moneda.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Moneda.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir/Moneda.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTicketingSystem.dir/Repository.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Repository.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Repository.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir/Repository.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTicketingSystem.dir/Service.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Service.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Service.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir/Service.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTicketingSystem.dir/UI.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/UI.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/UI.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir/UI.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTests.dir/Tests.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Tests.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Tests.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTests.dir/Tests.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTests.dir/Bilet.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Bilet.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Bilet.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTests.dir/Bilet.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTests.dir/Moneda.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Moneda.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Moneda.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTests.dir/Moneda.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTests.dir/Repository.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Repository.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Repository.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTests.dir/Repository.cpp.o"
+},
+{
+  "directory": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/TransportTests.dir/Service.cpp.o -c /Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Service.cpp",
+  "file": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/Service.cpp",
+  "output": "/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTests.dir/Service.cpp.o"
+}
+]

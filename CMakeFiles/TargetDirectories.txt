@@ -1,0 +1,4 @@
+/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTicketingSystem.dir
+/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/TransportTests.dir
+/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/argintteo/CLionProjects/TransportTicketingSystem_OOP/cmake-build-debug/CMakeFiles/rebuild_cache.dir
